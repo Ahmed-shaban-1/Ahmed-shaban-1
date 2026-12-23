@@ -41,8 +41,8 @@
 | Project | Built with | What it shows |
 | :--- | :--- | :--- |
 | [**Car Sales Dashboard**](https://github.com/Ahmed-shaban-1/car-sales-dashboard-powerbi) | Power BI | Data model, DAX measures, two-page interactive dashboard |
-| [**Sales Analysis with pandas**](https://github.com/Ahmed-shaban-1/sales-analysis-pandas) | Python · Jupyter | Filtering, groupby aggregations, salesperson contribution, monthly trends |
-| [**Instagram Engagement Analysis**](https://github.com/Ahmed-shaban-1/instagram-engagement-analysis) | Python · Jupyter | Engagement drivers, correlations, and follow-through by traffic source |
+| [**Sales Analysis with pandas**](https://github.com/Ahmed-shaban-1/sales-analysis-pandas) | Python | Filtering, groupby aggregations, salesperson contribution, monthly trends |
+| [**Instagram Engagement Analysis**](https://github.com/Ahmed-shaban-1/instagram-engagement-analysis) | Python | Engagement drivers, correlations, and follow-through by traffic source |
 | [**Hospital Database Design**](https://github.com/Ahmed-shaban-1/hospital-db-design) | SQL · ERD | Entity-relationship design for a hospital system |
 | [**Company Database Queries**](https://github.com/Ahmed-shaban-1/company-db-queries) | SQL | Computed columns, salary filters, department lookups |
 | [**SQL Practice**](https://github.com/Ahmed-shaban-1/sql-practice) | SQL | Filtering, ordering, string functions, date filters on a sample employee table |
@@ -55,9 +55,3 @@
 ### 🤝 Connect with me
 
 <a href="https://www.linkedin.com/in/ahmed-shaban-b12a03385/"><img src="https://img.shields.io/badge/LinkedIn-ahmed--shaban--b12a03385-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E88E5,100:0B3C5D&height=110&section=footer" width="100%" alt="" />
-
-</div>
