@@ -1,33 +1,33 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C5D,100:1E88E5&height=190&section=header&text=Ahmed%20Shaaban&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Cairo%2C%20Egypt&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Ahmed Shaaban" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B0000,100:0D0D0D&height=190&section=header&text=Ahmed%20Shaaban&fontSize=44&fontColor=D4AF37&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Cairo%2C%20Egypt&descAlignY=62&descSize=16" width="100%" alt="Ahmed Shaaban" />
 
 <h1>Hi 👋, I'm Ahmed Shaaban</h1>
 
 <h3>Data analyst based in Cairo, Egypt. I clean messy data, query it, and turn it into dashboards and answers people can act on.</h3>
 
-<a href="https://www.linkedin.com/in/ahmed-shaban-b12a03385/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Shaaban-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Cairo-Egypt-0B3C5D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Cairo, Egypt" />
+<a href="https://www.linkedin.com/in/ahmed-shaban-b12a03385/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Shaaban-0D0D0D?style=for-the-badge&labelColor=8B0000&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Cairo-Egypt-0D0D0D?style=for-the-badge&labelColor=8B0000&logo=googlemaps&logoColor=D4AF37" alt="Cairo, Egypt" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D4AF37&height=3" width="100%" alt="" />
 
 </div>
 
----
-
-### 🧰 Languages and tools
+### <img src="https://img.shields.io/badge/-D4AF37?style=flat-square" height="12" alt="" /> 🧰 Languages and tools
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/SQL-8B0000?style=for-the-badge&logoColor=D4AF37" alt="SQL" />
+<img src="https://img.shields.io/badge/Power%20BI-8B0000?style=for-the-badge&logo=powerbi&logoColor=D4AF37" alt="Power BI" />
+<img src="https://img.shields.io/badge/Excel-8B0000?style=for-the-badge&logo=microsoftexcel&logoColor=D4AF37" alt="Excel" />
+<img src="https://img.shields.io/badge/Python-8B0000?style=for-the-badge&logo=python&logoColor=D4AF37" alt="Python" />
+<img src="https://img.shields.io/badge/pandas-8B0000?style=for-the-badge&logo=pandas&logoColor=D4AF37" alt="pandas" />
+<img src="https://img.shields.io/badge/Jupyter-8B0000?style=for-the-badge&logo=jupyter&logoColor=D4AF37" alt="Jupyter" />
+<img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" />
 
 </div>
 
-### 📊 What I work with
+### <img src="https://img.shields.io/badge/-D4AF37?style=flat-square" height="12" alt="" /> 📊 What I work with
 
 | Tool | What I do with it |
 | :--- | :--- |
@@ -36,7 +36,7 @@
 | **Excel** | Formulas, counting logic, and cleaning up an orders dataset |
 | **Python (pandas)** | Exploratory analysis: filtering, groupby aggregations, contribution and trend analysis, correlations |
 
-### 📁 Projects
+### <img src="https://img.shields.io/badge/-D4AF37?style=flat-square" height="12" alt="" /> 📁 Projects
 
 | Project | Built with | What it shows |
 | :--- | :--- | :--- |
@@ -48,10 +48,16 @@
 | [**SQL Practice**](https://github.com/Ahmed-shaban-1/sql-practice) | SQL | Filtering, ordering, string functions, date filters on a sample employee table |
 | [**Excel Data Analysis**](https://github.com/Ahmed-shaban-1/excel-data-analysis) | Excel | Formulas, counting logic, analysis of an orders dataset |
 
-### 🎓 Education
+### <img src="https://img.shields.io/badge/-D4AF37?style=flat-square" height="12" alt="" /> 🎓 Education
 
 **Data Analysis Diploma** — EraaSoft Academy · Feb 2026
 
-### 🤝 Connect with me
+### <img src="https://img.shields.io/badge/-D4AF37?style=flat-square" height="12" alt="" /> 🤝 Connect with me
 
-<a href="https://www.linkedin.com/in/ahmed-shaban-b12a03385/"><img src="https://img.shields.io/badge/LinkedIn-ahmed--shaban--b12a03385-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/ahmed-shaban-b12a03385/"><img src="https://img.shields.io/badge/LinkedIn-ahmed--shaban--b12a03385-0D0D0D?style=for-the-badge&labelColor=8B0000&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,100:8B0000&height=70&section=footer" width="100%" alt="" />
+
+</div>
